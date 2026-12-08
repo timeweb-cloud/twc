@@ -833,7 +833,6 @@ twc cluster --help
 twc cluster create --name myproj-dev \
     --k8s-version v1.22.17 \
     --network-driver canal \
-    --ingress \
     --add-worker-group name=gr-1,preset=443,count=2 \
     --add-worker-group name=gr-2,preset=399,count=4
 ```
@@ -844,7 +843,7 @@ twc cluster create --name myproj-dev \
 twc cluster create --name myproj-dev
 ```
 
-В таком случае будут применены параметры по умолчанию: cетевой драйвер `canal`, Ingress, одна группа воркер-нод, одна воркер-нода с минимальным пресетом (1Гб RAM, 1 CPU).
+В таком случае будут применены параметры по умолчанию: cетевой драйвер `canal`, одна группа воркер-нод, одна воркер-нода с минимальным пресетом (1Гб RAM, 1 CPU).
 
 ## Подключение к кластеру
 

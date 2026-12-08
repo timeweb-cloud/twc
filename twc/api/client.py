@@ -1461,7 +1461,7 @@ class TimewebCloud(TimewebCloudBase):
         network_driver: str,
         preset_id: int,
         description: Optional[str] = None,
-        ingress: bool = True,
+        ingress: Optional[bool] = None,  # deprecated
         worker_groups: Optional[list] = None,
     ):
         """Create Kubernetes cluster. Default worker groups::
@@ -1479,7 +1479,6 @@ class TimewebCloud(TimewebCloudBase):
             "ha": False,
             "k8s_version": k8s_version,
             "network_driver": network_driver,
-            "ingress": ingress,
             "preset_id": preset_id,
             **(
                 {"worker_groups": worker_groups}
