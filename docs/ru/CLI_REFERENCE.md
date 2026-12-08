@@ -753,7 +753,6 @@ $ twc cluster create [OPTIONS]
 * `--k8s-version TEXT`: Kubernetes version. See 'twc k8s list-k8s-versions'. Latest by deafult.
 * `--master-preset-id INTEGER`: Master node configuration preset. Minimal by default.
 * `--network-driver TEXT`: Network driver.  [default: canal]
-* `--ingress / --no-ingress`: Enable Nginx ingress.  [default: ingress]
 * `--add-worker-group NAME,PRESET_ID,NODE_COUNT`: Add workers node group.
 * `--project-id INTEGER`: Add cluster to specific project.
 * `--help`: Show this message and exit.

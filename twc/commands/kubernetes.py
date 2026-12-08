@@ -137,7 +137,6 @@ def cluster_create(
         "canal",
         help="Network driver.",
     ),
-    ingress: bool = typer.Option(True, help="Enable Nginx ingress."),
     worker_groups: List[str] = typer.Option(
         None,
         "--add-worker-group",
@@ -212,7 +211,6 @@ def cluster_create(
         description=desc,
         k8s_version=k8s_version,
         network_driver=network_driver,
-        ingress=ingress,
         worker_groups=worker_groups,
         preset_id=master_preset_id,
     )
