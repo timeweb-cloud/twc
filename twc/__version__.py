@@ -12,5 +12,5 @@
 import sys
 
 
-__version__ = "2.15.5"
+__version__ = "2.15.6"
 __pyversion__ = sys.version.replace("\n", "")
