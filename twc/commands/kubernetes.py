@@ -137,12 +137,6 @@ def cluster_create(
         "canal",
         help="Network driver.",
     ),
-    ingress: Optional[bool] = typer.Option(
-        None,
-        "--ingress/--no-ingress",
-        help="DEPRECATED. Enable Nginx ingress (has no effect).",
-        hidden=True,
-    ),
     worker_groups: List[str] = typer.Option(
         None,
         "--add-worker-group",
@@ -158,12 +152,6 @@ def cluster_create(
     ),
 ):
     """Create Kubernetes cluster."""
-    if ingress is not None:
-        print(
-            "Option --ingress/--no-ingress is deprecated and has no effect; "
-            "it will be removed in a future major release.",
-            file=sys.stderr,
-        )
     client = create_client(config, profile)
 
     if worker_groups:
