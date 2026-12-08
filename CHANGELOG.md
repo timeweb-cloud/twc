@@ -6,11 +6,7 @@
 
 ## Изменено
 
-- Убрана опция `--ingress / --no-ingress` при создании Kubernetes-кластера (`twc cluster create`).
-
-## ❗Обратно несовместимые изменения в CLI
-
-- Из команды `twc cluster create` удалён флаг `--ingress / --no-ingress`, а из метода `create_k8s_cluster` — параметр `ingress`. Поле `ingress` больше не передаётся при создании кластера.
+- Опция `--ingress / --no-ingress` команды `twc cluster create` и параметр `ingress` метода `create_k8s_cluster` помечены как устаревшие (deprecated) и больше не передаются в API. При указании опции в CLI выводится предупреждение в `stderr`.
 
 # Версия 2.15.5 (2026.10.29)
 
